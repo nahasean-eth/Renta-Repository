@@ -1,0 +1,8 @@
+{
+  "name": "renta.ai",
+  "description": "A trust and execution layer for specialized AI agents to compete, execute, and build reputation through verified outcomes.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
